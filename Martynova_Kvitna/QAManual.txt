@@ -1,3 +1,4 @@
 Тест
 
 Нові зміни
+commit to branch katerina.martinova.gitpractice
